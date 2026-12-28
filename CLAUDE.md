@@ -15,6 +15,7 @@ The Hugo source for [werkspc.com](https://werkspc.com/) — Gary Dalton's person
 hugo server -D --watch --poll 700ms --bind 0.0.0.0 --liveReloadPort=1313
 ```
 
+- The dev container runs as `vscode` (UID 1000), never root: root would leave root-owned files in the bind-mounted repo and break git on the host. Claude Code's config persists in the shared `claude-config` Docker volume via `CLAUDE_CONFIG_DIR`. See "Dev container setup" in `README.md`.
 - Publication is controlled purely by front-matter `draft:` at push time.
 - Git workflow: commit only when asked; **never push** — Gary always pushes.
 - `render-build.sh` notes: Render's checkout is shallow with **no git remote**, so the script unshallows from the explicit GitHub URL — required for `enableGitInfo` last-modified dates. Render's API WAF rejects build commands containing `curl|tar`, which is why the logic lives in this script and the dashboard command is just `bash render-build.sh`.

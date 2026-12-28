@@ -4,15 +4,24 @@
     "dockerfile": "Dockerfile",
     "context": ".."
   },
-  "remoteUser": "root",
+  "remoteUser": "vscode",
   "forwardPorts": [1313],
   // Optional read-only view of the separate research repo (host ~/sites/research)
   // at /workspaces/research. Not every PC has it, and a missing bind source stops
   // the container from starting, so create an empty folder on the host if needed.
   "initializeCommand": "mkdir -p \"$HOME/sites/research\"",
   "mounts": [
-    "source=${localEnv:HOME}/sites/research,target=/workspaces/research,type=bind,readonly"
+    "source=${localEnv:HOME}/sites/research,target=/workspaces/research,type=bind,readonly",
+    // Keeps Claude Code's login, settings and chat history across rebuilds.
+    // Fixed name, so other dev containers on this PC can share the same volume.
+    "source=claude-config,target=/home/vscode/.claude,type=volume"
   ],
+  // Puts .claude.json inside the volume too (it defaults to the home folder).
+  "containerEnv": {
+    "CLAUDE_CONFIG_DIR": "/home/vscode/.claude"
+  },
+  // Docker creates new volumes owned by root, so hand it to vscode.
+  "onCreateCommand": "sudo chown -R vscode:vscode /home/vscode/.claude",
   // Trust the repo for git (needed by enableGitInfo) and install PostCSS deps.
   // The research mount is trusted too so git can read its history.
   "postCreateCommand": "git config --global --add safe.directory ${containerWorkspaceFolder} && git config --global --add safe.directory /workspaces/research && npm ci",
