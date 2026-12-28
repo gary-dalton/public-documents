@@ -6,8 +6,10 @@
   },
   "remoteUser": "root",
   "forwardPorts": [1313],
-  // Read-only view of the separate research repo (host ~/sites/research) at
-  // /workspaces/research. The host folder must exist or the container won't start.
+  // Optional read-only view of the separate research repo (host ~/sites/research)
+  // at /workspaces/research. Not every PC has it, and a missing bind source stops
+  // the container from starting, so create an empty folder on the host if needed.
+  "initializeCommand": "mkdir -p \"$HOME/sites/research\"",
   "mounts": [
     "source=${localEnv:HOME}/sites/research,target=/workspaces/research,type=bind,readonly"
   ],
