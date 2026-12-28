@@ -72,7 +72,7 @@ To share the login with another project's dev container on the same PC, merge th
 Containers built before this change kept chats in `/root/.claude`, which a rebuild deletes. To carry them over, run these on the host, using container IDs from `docker ps`:
 
 ```bash
-# Before rebuilding
+# Before rebuilding (the backup folder must not exist yet; see below)
 docker cp <old-id>:/root/.claude/projects ~/claude-projects-backup
 
 # After rebuilding
@@ -80,3 +80,5 @@ docker exec -u root <new-id> mkdir -p /home/vscode/.claude/projects
 docker cp ~/claude-projects-backup/. <new-id>:/home/vscode/.claude/projects/
 docker exec -u root <new-id> chown -R vscode:vscode /home/vscode/.claude
 ```
+
+If `~/claude-projects-backup` already exists, `docker cp` puts the new copy in a `projects` folder inside it instead of updating it, and Claude Code won't find those chats after the restore. To back up again, rename or delete the old backup first.
