@@ -6,8 +6,14 @@
   },
   "remoteUser": "root",
   "forwardPorts": [1313],
+  // Read-only view of the separate research repo (host ~/sites/research) at
+  // /workspaces/research. The host folder must exist or the container won't start.
+  "mounts": [
+    "source=${localEnv:HOME}/sites/research,target=/workspaces/research,type=bind,readonly"
+  ],
   // Trust the repo for git (needed by enableGitInfo) and install PostCSS deps.
-  "postCreateCommand": "git config --global --add safe.directory ${containerWorkspaceFolder} && npm ci",
+  // The research mount is trusted too so git can read its history.
+  "postCreateCommand": "git config --global --add safe.directory ${containerWorkspaceFolder} && git config --global --add safe.directory /workspaces/research && npm ci",
   // "postCreateCommand": "hugo server -D --bind 0.0.0.0 --poll 700ms",
   // "postCreateCommand": "hugo server -D --bind 0.0.0.0",
   "customizations": {
