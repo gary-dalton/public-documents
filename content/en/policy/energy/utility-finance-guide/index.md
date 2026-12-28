@@ -159,11 +159,11 @@ The PSC sets two percentages against the rate base. The first is the profit rate
 
 The utility proposes both percentages in its application. The Commission's staff, the state's consumer advocate, and other customers can counter with their own. The PSC decides among them after the argument, or it approves a settlement among them.
 
-The current case sets rates for two test years. The utility asks for a revenue requirement of \$3.96 billion for its Wisconsin retail customers in 2027 and \$4.14 billion in 2028, 7.3 percent and 12.1 percent more than current rates collect. Its annual report gives the reasons: capital investment in new wind, solar, battery storage, and natural gas generation; reliability investment in the distribution system, including burying lines; and changes in its wholesale business with other utilities. Most of that is new plant entering the rate base, so most of the increase arrives as depreciation and return rather than as operating cost.
+The most recent case set rates for two test years. The utility asked for a revenue requirement of \$3.96 billion for its Wisconsin retail customers in 2027 and \$4.14 billion in 2028, 7.3 percent and 12.1 percent more than current rates collect. The PSC decided the case in November 2026 and issued its written order in December. The order approved \$3.85 billion and \$4.00 billion, 3.8 percent and 7.4 percent more. The utility's annual report gives the reasons for the request: capital investment in new wind, solar, battery storage, and natural gas generation; reliability investment in the distribution system, including burying lines; and changes in its wholesale business with other utilities. Most of that is new plant entering the rate base, so most of the increase arrives as depreciation and return rather than as operating cost.
 
 ### Sales forecast
 
-The second number is a forecast of how much electricity customers are expected to buy. The period the forecast covers is called the _test year_: the costs and the sales are both estimated for the same span, so that the total collected matches the total spent. In Wisconsin a rate case sets two test years, the two calendar years after the year the case is decided. The current case, decided in 2026, uses 2027 and 2028. The Commission approves the forecast in the rate case, alongside the revenue requirement it divides.
+The second number is a forecast of how much electricity customers are expected to buy. The period the forecast covers is called the _test year_: the costs and the sales are both estimated for the same span, so that the total collected matches the total spent. In Wisconsin a rate case sets two test years, the two calendar years after the year the case is decided. The most recent case, decided in 2026, uses 2027 and 2028. The Commission approves the forecast in the rate case, alongside the revenue requirement it divides.
 
 <div style="break-after: page;"></div>
 
@@ -195,11 +195,11 @@ The interest on the utility's debt is contractual. The return to shareholders is
 
 The chart below draws the authorized return at We Energies since 1986 against the national average and the yield on 10-year government bonds. The dotted line is Wisconsin Power and Light, another of the state's large investor-owned utilities, drawn to show that the pattern is not particular to We Energies.
 
-![Authorized return on equity at We Energies and Wisconsin Power and Light against the national average and the 10-year Treasury, 1986 to 2026, with the current 9.90 percent request marked](imgs/guide-roe-authorized.png)
+![Authorized return on equity at We Energies and Wisconsin Power and Light against the national average and the 10-year Treasury, 1986 to 2026, with the 2026 request of 9.90 percent marked](imgs/guide-roe-authorized.png)
 
 Government bonds pay a modest return and almost never fail. Anything less secure must offer a higher return. That is the risk premium paid for the lower safety of the investment. How large it needs to be depends on the investor's perceived risk. A regulated monopoly is a low-risk business. It has a fixed territory and rates set by the state. Utility stock prices are generally less volatile than the stock market as a whole. Debt rating agencies weigh the quality of a utility's regulation directly in its credit grade. The ROE the PSC sets is its estimate of what those investors require to become or remain shareholders. The rate the PSC determines is applied to the plant's unrecovered balance and the approved equity share, not the market price of the shares.
 
-Various parties argue for different numbers. In the current case, the utility asks for 9.90 percent, the PSC's staff recommends 9.50 percent, and the state's consumer advocate says 9.10 percent. All three come from financial models fed different assumptions, and one assumption, the size of the risk premium investors demand for holding stocks, does much of the work. The utility's witness uses 8.2 percent for that number, while the staff and the consumer advocate both use 5 percent. That number is the extra return investors expect from stocks as a whole over government bonds. It is an input to the models, not the premium the utility itself is granted.
+Various parties argue for different numbers. In the most recent case, the utility asked for 9.90 percent, the PSC's staff recommended 9.50 percent, and the state's consumer advocate said 9.10 percent. The PSC set 9.50 percent. All three came from financial models fed different assumptions, and one assumption, the size of the risk premium investors demand for holding stocks, did much of the work. The utility's witness used 8.2 percent for that number, while the staff and the consumer advocate both used 5 percent. That number is the extra return investors expect from stocks as a whole over government bonds. It is an input to the models, not the premium the utility itself is granted.
 
 The authorized rate has generally decreased for forty years. Interest rates fell across most of that span but have risen since 2020.
 
@@ -270,7 +270,7 @@ For scale: the utility's own application compared a bond rate of around 2.5 perc
 
 ## Rate classes
 
-A rate class is a group of customers who share cost characteristics and who are billed under the same schedule. We Energies' cost study in the current case uses ten classes:
+A rate class is a group of customers who share cost characteristics and who are billed under the same schedule. We Energies' cost study in the most recent case uses ten classes:
 
 1. residential flat;
 2. residential time-of-use;
@@ -333,7 +333,7 @@ Read down each column and the two rate classes are made of different costs. Half
 
 Schedule 5 says what each class costs to serve. Three more steps turn that into the prices on a bill.
 
-The PSC determines the *revenue allocation*, the applied allocation of costs to customer classes. It uses the cost study as its starting point. The utility proposes, and its witness describes the proposal as moving "towards the results of class COSS while balancing other rate design considerations, including rate stability and gradualism," with a design "intended to avoid giving some customer classes large decreases while others receive large increases." In the current case the utility proposed every class at its cost, within rounding, so the gaps in the study became the requested increases: 10 percent for residential flat and 6 percent for general primary in 2027, and 16 percent and 9 percent by 2028.
+The PSC determines the *revenue allocation*, the applied allocation of costs to customer classes. It uses the cost study as its starting point. The utility proposes, and its witness describes the proposal as moving "towards the results of class COSS while balancing other rate design considerations, including rate stability and gradualism," with a design "intended to avoid giving some customer classes large decreases while others receive large increases." In the most recent case the utility proposed every class at its cost, within rounding, so the gaps in the study became the requested increases: 10 percent for residential flat and 6 percent for general primary in 2027, and 16 percent and 9 percent by 2028. The PSC approved smaller increases: 5 percent for residential flat and 3 percent for general primary in 2027, and 10 percent and 5 percent by 2028.
 
 *Rate design* turns each class's revenue into the charges on its bill. Three kinds of charge are in use:
 
@@ -356,7 +356,7 @@ Here is the Rg-1 sheet as it stands: Sheet 21 of the utility's electric tariff, 
 
 <p><small>We Energies' residential rate schedule Rg-1 as it stands: Sheet 21 of the utility's electric tariff, effective January 1, 2026.</small></p>
 
-The customer charge is the fixed monthly amount, about fifteen dollars a month. The energy charge is the price per kilowatt-hour, and it is the number the rate case proposes to move, to 21.565 cents in 2027. The fuel cost adjustment tracks the year's fuel price against what the rate assumed. The environmental control charge is the securitization charge from the section above, the one that cannot be waived or bypassed.
+The customer charge is the fixed monthly amount, about fifteen dollars a month. The energy charge is the price per kilowatt-hour, and it is the number the rate case moved. The utility proposed 21.565 cents for 2027. The PSC approved 20.483 cents for 2027 and 21.507 cents for 2028. The fuel cost adjustment tracks the year's fuel price against what the rate assumed. The environmental control charge is the securitization charge from the section above, the one that cannot be waived or bypassed.
 
 ## Why the classes move differently
 
@@ -380,9 +380,9 @@ The fourth is the reach of securitization. Wisconsin's law allows the bonds for 
 
 Two proceedings matter, and they get different attention.
 
-The rate case, docket 5-UR-112, sets what you pay starting in 2027. As of September 2026 it has more than two thousand filings, and public comments arrive daily.
+The rate case, docket 5-UR-112, set what you pay starting in 2027. It was decided in November 2026. By the written order that December, it had more than four thousand filings and more than 1,800 public comments.
 
-The depreciation proceeding sets the retirement dates and depreciation schedules that determine how much profit accrues and for how long. The last one, docket 5-DU-103, drew seventeen documents total: an application, two rounds of questions from a single Commission analyst, and a final decision. The current one, 5-DU-104, has eleven documents as of September 2026, no intervenors, and no public comments.
+The depreciation proceeding sets the retirement dates and depreciation schedules that determine how much profit accrues and for how long. The last one, docket 5-DU-103, drew seventeen documents total: an application, two rounds of questions from a single Commission analyst, and a final decision. The latest one, 5-DU-104, had eleven documents as of September 2026, no intervenors, and no public comments. It was decided in November 2026.
 
 ---
 
@@ -403,7 +403,9 @@ None of the terms above require a finance background, but each has a longer plai
 
 This is a guide, so nothing above carries a footnote. Every claim traces to a public record, listed below by the section it supports. We Energies is the trade name of Wisconsin Electric Power Company, which the Commission's filings abbreviate WEPCO; the three names are one company. Commission filings are cited by docket and reference number, and any of them can be pulled up at the Public Service Commission's Electronic Records Filing system by substituting that number into `https://apps.psc.wi.gov/ERF/ERFview/viewdoc.aspx?docid=`. The references and their citation tracking are maintained with Claude AI's help.
 
-**The rate case, and the arguing over the return.** Everything on the current case comes from docket 5-UR-112.
+**The rate case, and the arguing over the return.** Everything on the most recent case comes from docket 5-UR-112.
+
+- The outcome: decided at the Commission's open meeting of November 5, 2026, minutes at REF# 619420, and issued as the Final Decision of December 17, 2026, REF# 621507. The 9.50 percent return is Finding of Fact 104. The approved revenue, \$3,854,902,096 against \$3,715,201,512 at present rates for 2027, 3.76 percent, and \$4,002,648,705 against \$3,725,928,973 for 2028, 7.43 percent: Appendix B and Appendix C, Schedule 1. The approved class increases, 5.24 and 9.94 percent for residential flat and 3.01 and 5.31 percent for general primary: the same schedules. The residential energy charge: Appendix B and Appendix C, Schedule 3. The count of public comments: page 3. The count of filings, 4,697: the docket's listing in the Commission's electronic filing system on December 14, 2026. The depreciation decision of November 4, 2026 in docket 5-DU-104: page 79.
 
 - The three competing returns, 9.90, 9.50, and 9.10: Rebuttal-WEPCO WG-Bulkley, REF# 607541, Figure 1.
 - The risk-premium fight, 8.2 percent against 5: Rebuttal-CUB-Kihm, REF# 607622, which quotes Commission staff witness Adams.
