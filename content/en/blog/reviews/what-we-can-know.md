@@ -17,7 +17,7 @@ expiryDate: ""
 layout: ""
 include_toc: false
 show_comments: false
-draft: true
+draft: false
 tags: ["books", "fiction"]
 categories: ["reviews"]
 ---
