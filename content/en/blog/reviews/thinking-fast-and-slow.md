@@ -32,10 +32,8 @@ A non-fiction work about how we make judgments and decisions. Kahneman describes
 
 ## My Review
 
-Even a high cognitive load guy like myself relies on System 1, and often erroneously. I have made some effort to compile [my heuristics]({{< relref "/blog/thoughts/heuristics.md" >}}), and to build my skills so that they act even when I am using System 1.
+Even a high cognitive load guy like myself relies on System 1, and often erroneously. I have made some efforts to compile [my heuristics]({{< relref "/blog/thoughts/heuristics.md" >}}) and to make my skills act even when I am using System 1. Fast and slow thinking also comes up in [Question: The Inverted Learning Curve]({{< relref "/blog/thoughts/question-inverted-learning-curve.md" >}}).
 
-The book could cover more on how we can be exploited via these systems. It could also say more on how we can make an effort to overcome the limitations we arrive with.
+The book could cover more on how we can be exploited via these systems, and how we can make an effort to overcome the limitations we arrive with.
 
-Most readers would benefit from this book, though I would point many of them to *Misbehaving* by Richard Thaler as a first read, and to *Behave* by Robert Sapolsky for a deep dive.
-
-I also mention this book in [Question: The Inverted Learning Curve]({{< relref "/blog/thoughts/question-inverted-learning-curve.md" >}}), which asks how anyone still builds expert intuition when AI already outperforms the beginner.
+Most readers would benefit from *Thinking, Fast and Slow*, though I think I would point many of them to *Misbehaving* by Richard Thaler as a first read and to *Behave* by Robert Sapolsky for a deep dive.

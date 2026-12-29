@@ -32,12 +32,12 @@ A novel about Thomas, a scholar in the 22nd century, and his search for a lost p
 
 ## My Review
 
-I rarely read fiction. When I do, I try to read only the best, and I drop a book if it is not. I read this one a while ago, and there are no spoilers here.
+I rarely read fiction. I try to read only the best and drop it if it is not. I did not drop this one. It was a while ago that I read it, and there are no spoilers here.
 
-I like the presentation of the characters very much. Thomas begins to care more and more about the Vivien he imagines, and this affects both his studies and his relationship with his girlfriend. The various relationships ring true.
+I like the presentation of the characters very much. Thomas begins to care more about the Vivien he imagines, and this impacts his studies and his relationship with his girlfriend. The various relationships ring true.
 
 As readers, we do much the same as Thomas. We develop impressions of all of the characters based upon the knowledge we presume to have.
 
-What stays with me is how knowledge can be substantial, ephemeral, long-lasting, sturdy, and imaginative, all at the same time.
+I also like how knowledge can be substantial, ephemeral, long-lasting, sturdy, and imaginative simultaneously.
 
-Read this if you like a slow-build story that has complexity in its structure and relationships.
+A book for those who like a slow-build story that has complexity in structure and relationships.
