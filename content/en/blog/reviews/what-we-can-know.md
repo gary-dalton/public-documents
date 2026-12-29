@@ -32,12 +32,14 @@ A novel about Thomas, a scholar in the 22nd century, and his search for a lost p
 
 ## My Review
 
-I rarely read fiction. I try to read only the best and drop it if it is not. I did not drop this one. It was a while ago that I read it, and there are no spoilers here.
+I rarely read fiction. When I do, I try to read only highly recommended books and drop it if I decide it's not worth my time.
 
-I like the presentation of the characters very much. Thomas begins to care more about the Vivien he imagines, and this impacts his studies and his relationship with his girlfriend. The various relationships ring true.
+The development of the characters is thoughtful and progressive. The structure of the story itself is layered and the character relationships are well woven in. Thomas, a scholar researching the lost poem and the works of its famous author, Blundy, is just as involved a character as those he studies. He begins to care more and more about the Vivien he imagines, and this affects both his studies and his relationship with his girlfriend, Rose.
 
 As readers, we do much the same as Thomas. We develop impressions of all of the characters based upon the knowledge we presume to have.
 
-I also like how knowledge can be substantial, ephemeral, long-lasting, sturdy, and imaginative simultaneously.
+The book is also interesting in how it weaves knowledge, caring about knowledge, and the usefulness of knowledge into the story by considering the course that Thomas and Rose teach.
 
-A book for those who like a slow-build story that has complexity in structure and relationships.
+What stays with me is how knowledge can be substantial, ephemeral, long-lasting, sturdy, and imaginative, all at the same time.
+
+The review does not go any further in order to avoid spoiling the complex storyline.
